@@ -1,0 +1,98 @@
+.booking-page {
+  padding: 50px 0 70px;
+  max-width: 720px;
+}
+
+.booking-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4.5vw, 2.8rem);
+  margin: 10px 0 6px;
+}
+
+.booking-sub {
+  color: var(--text-muted);
+  margin: 0 0 30px;
+}
+
+.booking-summary {
+  margin-top: 26px;
+  padding: 22px;
+  background: var(--navy-900);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-summary__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border-strong);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.booking-summary__total strong {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--amber-400);
+}
+
+/* --- Confirmation ticket stub --- */
+.confirm-stub {
+  position: relative;
+  background: linear-gradient(155deg, var(--navy-800), var(--navy-900));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 40px 34px;
+  margin-top: 30px;
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+}
+
+.confirm-stub__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  margin: 10px 0 26px;
+}
+
+.confirm-stub__row {
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 2px dashed var(--border-strong);
+  border-bottom: 2px dashed var(--border-strong);
+  margin-bottom: 28px;
+}
+
+.confirm-stub__row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.confirm-stub__label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.confirm-stub__value {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.confirm-stub__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}

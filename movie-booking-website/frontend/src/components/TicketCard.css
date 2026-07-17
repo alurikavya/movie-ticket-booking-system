@@ -1,0 +1,143 @@
+.ticket-card {
+  display: flex;
+  align-items: stretch;
+  background: var(--navy-800);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  height: 168px;
+}
+
+.ticket-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+}
+
+.ticket-card__poster {
+  position: relative;
+  width: 128px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+.ticket-card__initials {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: rgba(245, 243, 238, 0.92);
+  letter-spacing: 0.02em;
+}
+
+.ticket-card__genre {
+  text-align: center;
+  color: rgba(245, 243, 238, 0.7);
+}
+
+/* The tear-line: circular notches top+bottom, dashed perforation between */
+.ticket-card__perf {
+  position: relative;
+  width: 0;
+  border-left: 2px dashed rgba(245, 243, 238, 0.22);
+  margin: 14px 0;
+}
+
+.ticket-card__perf::before,
+.ticket-card__perf::after {
+  content: "";
+  position: absolute;
+  left: -9px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--navy-950);
+}
+
+.ticket-card__perf::before {
+  top: -14px;
+}
+
+.ticket-card__perf::after {
+  bottom: -14px;
+}
+
+.ticket-card__stub {
+  flex: 1;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ticket-card__admit {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  color: var(--amber-400);
+}
+
+.ticket-card__title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 2px 0 4px;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ticket-card__meta {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.ticket-card__shows {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin: 8px 0 0;
+}
+
+@media (max-width: 520px) {
+  .ticket-card {
+    height: auto;
+    flex-direction: column;
+  }
+  .ticket-card__poster {
+    width: 100%;
+    flex-direction: row;
+    padding: 14px 18px;
+    justify-content: space-between;
+  }
+  .ticket-card__perf {
+    width: auto;
+    height: 0;
+    border-left: none;
+    border-top: 2px dashed rgba(245, 243, 238, 0.22);
+    margin: 0 16px;
+  }
+  .ticket-card__perf::before,
+  .ticket-card__perf::after {
+    top: -9px;
+    left: auto;
+  }
+  .ticket-card__perf::before {
+    left: -14px;
+  }
+  .ticket-card__perf::after {
+    right: -14px;
+    left: auto;
+  }
+}

@@ -1,0 +1,112 @@
+:root {
+  /* ---- Color: late-show cinema, not a template palette ---- */
+  --navy-950: #0a0d17;
+  --navy-900: #12162a;
+  --navy-800: #1a2038;
+  --navy-700: #242b4a;
+  --navy-600: #333c63;
+
+  --amber-500: #f2a93b;
+  --amber-400: #ffc168;
+  --amber-glow: rgba(242, 169, 59, 0.35);
+
+  --velvet-700: #7a1f2b;
+  --velvet-500: #a8394a;
+
+  --cream-100: #ede6d6;
+  --cream-050: #f6f2e9;
+
+  --success: #4fae7b;
+
+  --text-primary: #f5f3ee;
+  --text-secondary: #c7cbdb;
+  --text-muted: #838aa3;
+
+  --border-soft: rgba(245, 243, 238, 0.1);
+  --border-strong: rgba(245, 243, 238, 0.18);
+
+  /* ---- Type: condensed poster display + humanist body + mono for data ---- */
+  --font-display: "Big Shoulders Display", sans-serif;
+  --font-body: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* ---- Scale ---- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+
+  --shadow-card: 0 12px 32px rgba(5, 6, 12, 0.45);
+  --shadow-glow: 0 0 0 1px rgba(242, 169, 59, 0.25), 0 8px 24px var(--amber-glow);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--navy-950);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 900px 500px at 15% -10%, rgba(242, 169, 59, 0.08), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 100% 0%, rgba(122, 31, 43, 0.16), transparent 55%);
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber-500);
+  color: var(--navy-950);
+}
+
+/* Visible keyboard focus everywhere, per accessibility floor */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--amber-400);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--amber-400);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+}
